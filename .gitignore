@@ -11,3 +11,5 @@ django_invitations.egg-info/
 .coverage
 /.idea/
 
+config.bat
+node_modules
